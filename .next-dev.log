@@ -1,0 +1,11 @@
+
+> servygo-provider-web@0.1.0 dev D:\CodeRepository\servygo-provider-web
+> next dev "--port" "3005"
+
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:3005
+- Network:       http://172.31.240.1:3005
+✓ Ready in 880ms
+
+ GET /provider-company/overview 200 in 3.3s (next.js: 2.5s, application-code: 711ms)
+ GET /worker/overview?scenario=default&latency=10&error=overview 200 in 3.3s (next.js: 2.6s, application-code: 719ms)
